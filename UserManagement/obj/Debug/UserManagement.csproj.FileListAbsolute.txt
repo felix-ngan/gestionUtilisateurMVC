@@ -1,0 +1,7 @@
+C:\Users\nelle\source\repos\UserManagement\UserManagement\bin\Debug\UserManagement.exe.config
+C:\Users\nelle\source\repos\UserManagement\UserManagement\bin\Debug\UserManagement.exe
+C:\Users\nelle\source\repos\UserManagement\UserManagement\bin\Debug\UserManagement.pdb
+C:\Users\nelle\source\repos\UserManagement\UserManagement\obj\Debug\UserManagement.csproj.AssemblyReference.cache
+C:\Users\nelle\source\repos\UserManagement\UserManagement\obj\Debug\UserManagement.csproj.CoreCompileInputs.cache
+C:\Users\nelle\source\repos\UserManagement\UserManagement\obj\Debug\UserManagement.exe
+C:\Users\nelle\source\repos\UserManagement\UserManagement\obj\Debug\UserManagement.pdb
